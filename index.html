@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>The Name of the World — Interactive Microlearning</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!-- ===================================== -->
+<!-- PROLOGUE: THE PAGE AS A STAGE -->
+<!-- ------------------------------------- -->
+<!-- HTML is the structure of our lesson. -->
+<!-- Linguistics analogy: HTML gives us the "nouns" of the interface. -->
+<!-- UX analogy: HTML defines what the learner can see and interact with. -->
+
+
+<!-- ===================================== -->
+<!-- SCENE 1: THE OUTER WORLD -->
+<!-- ------------------------------------- -->
+<!-- This is the full lesson space. -->
+<!-- Everything in our microlearning module lives inside this app container. -->
+
+<div id="app">
+
+
+  <!-- ===================================== -->
+  <!-- SCENE 2: THE LESSON CARD -->
+  <!-- ------------------------------------- -->
+  <!-- This is the main reading area. -->
+  <!-- Think of it as a page from a magical book. -->
+
+  <div id="card">
+
+
+    <!-- ===================================== -->
+    <!-- SCENE 3: THE TITLE PLACE -->
+    <!-- ------------------------------------- -->
+    <!-- JavaScript will insert the current lesson title here. -->
+    <!-- Example: "Earthsea: Names as Power" -->
+<p id="subtitle">A micro-lesson on language and reality in Ursula K. Le Guin</p>
+    
+    <h1 id="title"></h1>
+
+
+    <!-- ===================================== -->
+    <!-- SCENE 4: THE MAIN TEXT PLACE -->
+    <!-- ------------------------------------- -->
+    <!-- JavaScript will insert the main explanation here. -->
+    <!-- This is where the learner reads the current idea. -->
+
+    <p id="text"></p>
+
+
+    <!-- ===================================== -->
+    <!-- SCENE 5: THE CHOICE AREA -->
+    <!-- ------------------------------------- -->
+    <!-- JavaScript will create buttons here. -->
+    <!-- Each button is an interpretive choice. -->
+
+    <div id="choices"></div>
+
+
+    <!-- ===================================== -->
+    <!-- SCENE 6: THE CONTINUE BUTTON -->
+    <!-- ------------------------------------- -->
+    <!-- This button appears when there are no choices. -->
+    <!-- It works like turning the page in a book. -->
+
+    <button id="nextBtn">Continue</button>
+
+
+  </div>
+
+
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
